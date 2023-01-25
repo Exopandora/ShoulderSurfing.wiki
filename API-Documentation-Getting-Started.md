@@ -54,7 +54,7 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
 
 ## Register Plugin ##
 
-Create a file called `shouldersurfing_plugin.json` in the root folder of your mod with the following contents:
+Create a file called `shouldersurfing_plugin.json` in the root folder of your mod (`src/main/resources`) with the following contents:
 
 ```json
 {
