@@ -62,3 +62,18 @@ Create a file called `shouldersurfing_plugin.json` in the root folder of your mo
     "entrypoint": "com.example.ExamplePlugin"
 }
 ```
+
+### 1.12 and earlier ###
+
+Annotate your plugin class with `@ShoulderSurfingPlugin`
+
+```java
+@ShoulderSurfingPlugin
+public class ExamplePlugin implements IShoulderSurfingPlugin {
+    @Override
+    public void register(IShoulderSurfingRegistrar registrar) {
+        // register your callbacks here
+    }
+}
+
+```
