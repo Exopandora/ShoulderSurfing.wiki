@@ -36,6 +36,14 @@ dependencies {
 }
 ```
 
+## NeoForge ##
+
+```groovy
+dependencies {
+    implementation "curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}"
+}
+```
+
 # Plugins #
 
 Plugins provide a way to extend the existing functionality of Shoulder Surfing.
