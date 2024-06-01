@@ -67,18 +67,18 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
 
 ## Registering a Plugin ##
 
-Create a file called `shouldersurfing_plugin.json` in the root folder of your mod (`src/main/resources`) with the following contents:
+Create a file called `shouldersurfing_plugin.json` in the root folder of your mod (`src/main/resources`) to register your plugin.
+The JSON must contain a single field called "entrypoint", which points to the class that should be loaded as a plugin.
 
 ```json
 {
-    // The path to your plugin implementation class
     "entrypoint": "com.example.ExamplePlugin"
 }
 ```
 
 ### 1.12 and earlier ###
 
-Annotate your plugin class with `@ShoulderSurfingPlugin`
+Simply annotate your plugin class with `@ShoulderSurfingPlugin`
 
 ```java
 @ShoulderSurfingPlugin
