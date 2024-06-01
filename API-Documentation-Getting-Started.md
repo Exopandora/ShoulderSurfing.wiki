@@ -20,7 +20,7 @@ repositories {
 ### Adding Dependencies ###
 
 The latest api version of Shoulder Surfing can be found [here](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded/files/all).
-Note that this is the file id an _not_ the version of ShoulderSurfing.
+Note that this is the file id and _not_ the version of ShoulderSurfing.
 
 #### Forge ####
 
