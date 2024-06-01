@@ -24,23 +24,23 @@ Note that this is the file id an _not_ the version of ShoulderSurfing.
 
 ```groovy
 dependencies {
-    implementation "curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}"
+    implementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
 }
 ```
 
 ## Fabric ##
 
-```groovy
+```kotlin
 dependencies {
-    modImplementation "curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}"
+    modImplementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
 }
 ```
 
 ## NeoForge ##
 
-```groovy
+```kotlin
 dependencies {
-    implementation "curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}"
+    implementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
 }
 ```
 
