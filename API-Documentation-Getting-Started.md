@@ -3,9 +3,9 @@
 To get stared with plugin development for Shoulder Surfing you need to add the following to your `build.gradle`
 
 
-## Configuring Buildscript ##
+## Buildscript Configuration ##
 
-### Add Repository ###
+### Adding Repositories ###
 
 ```kotlin
 repositories {
