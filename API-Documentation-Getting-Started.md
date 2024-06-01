@@ -36,7 +36,10 @@ dependencies {
 }
 ```
 
-# Creating Plugins #
+# Plugins #
+
+Plugins provide a way to extend the existing functionality of Shoulder Surfing.
+The following section describes how to create and successfully register a plugin.
 
 ## Plugin Class ##
 
