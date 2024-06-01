@@ -1,7 +1,6 @@
 # Gradle Setup #
 
-To get stared with plugin development for Shoulder Surfing you need to add the following to your `build.gradle`
-
+To get stared with developing with Shoulder Surfing you need to add the following to your `build.gradle`
 
 ## Buildscript Configuration ##
 
@@ -45,14 +44,3 @@ dependencies {
     implementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
 }
 ```
-
-# API #
-
-Starting with version 4.0.0, Shoulder Surfing provide a public interface to access previously internal values for third party mod developers through its API package.
-The API can be accessed in the following way:
-
-```java
-ShoulderSurfing.getInstance()
-```
-
-**NOTE**: A mod loader specific implementation must be present at runtime.
