@@ -2,33 +2,35 @@
 
 To get stared with plugin development for Shoulder Surfing you need to add the following to your `build.gradle`
 
-## Add Repository ##
 
-```groovy
+## Configuring Buildscript ##
+
+### Add Repository ###
+
+```kotlin
 repositories {
-    maven {
-        url "https://www.cursemaven.com"
+    maven("https://www.cursemaven.com") {
         content {
-            includeGroup "curse.maven"
+            includeGroup("curse.maven")
         }
     }
 }
 ```
 
-## Add Dependencies ##
+### Adding Dependencies ###
 
 The latest api version of Shoulder Surfing can be found [here](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded/files/all).
 Note that this is the file id an _not_ the version of ShoulderSurfing.
 
-## Forge ##
+#### Forge ####
 
-```groovy
+```kotlin
 dependencies {
     implementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
 }
 ```
 
-## Fabric ##
+#### Fabric ####
 
 ```kotlin
 dependencies {
@@ -36,7 +38,7 @@ dependencies {
 }
 ```
 
-## NeoForge ##
+#### NeoForge ####
 
 ```kotlin
 dependencies {
@@ -49,7 +51,7 @@ dependencies {
 Plugins provide a way to extend the existing functionality of Shoulder Surfing.
 The following section describes how to create and successfully register a plugin.
 
-## Plugin Class ##
+## Creating a Plugin Class ##
 
 Create a class that implements `IShoulderSurfingPlugin`
 
@@ -63,7 +65,7 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
 
 ```
 
-## Register Plugin ##
+## Registering a Plugin ##
 
 Create a file called `shouldersurfing_plugin.json` in the root folder of your mod (`src/main/resources`) with the following contents:
 

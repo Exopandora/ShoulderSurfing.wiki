@@ -1,6 +1,11 @@
-# `IAdaptiveItemCallback` #
+# IAdaptiveItemCallback #
 
-`boolean isHoldingAdaptiveItem(Minecraft minecraft, LivingEntity entity)`
+```
+boolean isHoldingAdaptiveItem(
+    Minecraft minecraft,
+    LivingEntity entity
+)
+```
 
 Can be used to implement custom switching behaviour for the adaptive crosshair for any item held.
 The final result is calculated from all partial results using a logical OR.

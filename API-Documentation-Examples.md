@@ -1,4 +1,4 @@
-# `IAdaptiveItemCallback` #
+# IAdaptiveItemCallback #
 
 ```java
 public class ExamplePlugin implements IShoulderSurfingPlugin {
