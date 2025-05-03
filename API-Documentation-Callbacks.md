@@ -56,3 +56,20 @@ Vec3 post(
 
 ### Returns ###
 * Vec3 - The modified target offset for the camera
+
+# ICameraCouplingCallback #
+
+```
+boolean isForcingCameraCoupling(
+    Minecraft minecraft
+)
+```
+
+This callback can be used to implement custom camera coupling rules.
+The final result is calculated from all partial results using a logical OR.
+
+### Parameters ###
+* minecraft - The Minecraft instance
+
+### Returns ###
+* Boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
