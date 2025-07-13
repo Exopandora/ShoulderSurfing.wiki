@@ -15,7 +15,7 @@ The final result is calculated from all partial results using a logical OR.
 * entity - The current camera entity
 
 ### Returns ###
-* Boolean - `true` if the dynamic crosshair should be displayed, `false` if the static crosshair should be displayed
+* boolean - `true` if the dynamic crosshair should be displayed, `false` if the static crosshair should be displayed
 
 # ICameraCouplingCallback #
 
@@ -32,7 +32,7 @@ The final result is calculated from all partial results using a logical OR.
 * minecraft - The Minecraft instance
 
 ### Returns ###
-* Boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
+* boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
 
 # ICameraEntityTransparencyCallback #
 
