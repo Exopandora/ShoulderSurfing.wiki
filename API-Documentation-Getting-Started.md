@@ -1,6 +1,6 @@
 # Gradle Setup #
 
-To get stared with developing with Shoulder Surfing you need to add the following to your `build.gradle`
+To get stared with developing with Shoulder Surfing Reloaded you need to add the following to your `build.gradle`
 
 ## Buildscript Configuration ##
 
@@ -18,8 +18,8 @@ repositories {
 
 ### Adding Dependencies ###
 
-The latest api version of Shoulder Surfing can be found [here](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded/files/all).
-Note that this is the file id and _not_ the version of ShoulderSurfing.
+The latest api version of Shoulder Surfing Reloaded can be found [here](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded/files/all).
+Note that this is the file id and _not_ the version of Shoulder Surfing Reloaded.
 
 #### Fabric ####
 

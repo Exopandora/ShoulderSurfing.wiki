@@ -1,4 +1,4 @@
-Plugins provide a way to extend the existing functionality of Shoulder Surfing.
+Plugins provide a way to extend the existing functionality of Shoulder Surfing Reloaded.
 The following section describes how to create and successfully register a plugin.
 
 ## Creating a Plugin Class ##
