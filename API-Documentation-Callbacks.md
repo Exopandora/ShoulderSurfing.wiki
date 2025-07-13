@@ -34,6 +34,27 @@ The final result is calculated from all partial results using a logical OR.
 ### Returns ###
 * Boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
 
+# ICameraEntityTransparencyCallback #
+
+```
+float getCameraEntityAlpha(
+    IShoulderSurfing instance,
+    Entity cameraEntity,
+    float partialTick
+)
+```
+
+his callback can be used to implement custom camera entity transparency rules.
+The final result is the minimum value from all partial results.
+
+### Parameters ###
+* instance - The IShoulderSurfing instance
+* cameraEntity - The camera entity
+* partialTick - The render partial tick
+
+### Returns ###
+* float - The alpha value to use for camera entity rendering, ranging from <code>0.0F</code> (invisible) to <code>1.0F</code> (opaque)
+
 # ITargetCameraOffsetCallback #
 
 This callback can be used to implement custom target camera offsets.
