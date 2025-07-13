@@ -17,6 +17,23 @@ The final result is calculated from all partial results using a logical OR.
 ### Returns ###
 * Boolean - `true` if the dynamic crosshair should be displayed, `false` if the static crosshair should be displayed
 
+# ICameraCouplingCallback #
+
+```
+boolean isForcingCameraCoupling(
+    Minecraft minecraft
+)
+```
+
+This callback can be used to implement custom camera coupling rules.
+The final result is calculated from all partial results using a logical OR.
+
+### Parameters ###
+* minecraft - The Minecraft instance
+
+### Returns ###
+* Boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
+
 # ITargetCameraOffsetCallback #
 
 This callback can be used to implement custom target camera offsets.
@@ -56,20 +73,3 @@ Vec3 post(
 
 ### Returns ###
 * Vec3 - The modified target offset for the camera
-
-# ICameraCouplingCallback #
-
-```
-boolean isForcingCameraCoupling(
-    Minecraft minecraft
-)
-```
-
-This callback can be used to implement custom camera coupling rules.
-The final result is calculated from all partial results using a logical OR.
-
-### Parameters ###
-* minecraft - The Minecraft instance
-
-### Returns ###
-* Boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
