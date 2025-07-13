@@ -21,19 +21,19 @@ repositories {
 The latest api version of Shoulder Surfing can be found [here](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded/files/all).
 Note that this is the file id and _not_ the version of ShoulderSurfing.
 
-#### Forge ####
-
-```kotlin
-dependencies {
-    implementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
-}
-```
-
 #### Fabric ####
 
 ```kotlin
 dependencies {
     modImplementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
+}
+```
+
+#### Forge ####
+
+```kotlin
+dependencies {
+    implementation("curse.maven:shoulder-surfing-reloaded-243190:${shouldersurfing_api_version}")
 }
 ```
 
