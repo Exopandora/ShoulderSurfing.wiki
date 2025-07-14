@@ -64,7 +64,7 @@ float getCameraEntityAlpha(
 )
 ```
 
-his callback can be used to implement custom camera entity transparency rules.
+This callback can be used to implement custom camera entity transparency rules.
 The final result is the minimum value from all partial results.
 
 ### Parameters ###
