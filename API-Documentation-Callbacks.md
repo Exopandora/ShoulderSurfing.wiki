@@ -20,7 +20,7 @@ public class CustomCallback implements IAdaptiveItemCallback, ITickableCallback 
 
 # IAdaptiveItemCallback #
 
-```
+```java
 boolean isHoldingAdaptiveItem(
     Minecraft minecraft,
     LivingEntity entity
@@ -39,7 +39,7 @@ The final result is calculated from all partial results using a logical OR.
 
 # ICameraCouplingCallback #
 
-```
+```java
 boolean isForcingCameraCoupling(
     Minecraft minecraft
 )
@@ -56,7 +56,7 @@ The final result is calculated from all partial results using a logical OR.
 
 # ICameraEntityTransparencyCallback #
 
-```
+```java
 float getCameraEntityAlpha(
     IShoulderSurfing instance,
     Entity cameraEntity,
@@ -81,7 +81,7 @@ This callback can be used to implement custom target camera offsets.
 There are two distinct methods, invoked at different time steps of the camera offset calculation.
 Both methods provide a default NOP implementation.
 
-```
+```java
 Vec3 pre(
     IShoulderSurfing instance,
     Vec3 targetOffset,
@@ -99,7 +99,7 @@ Vec3 pre(
 
 ---
 
-```
+```java
 Vec3 post(
     IShoulderSurfing instance,
     Vec3 targetOffset,
