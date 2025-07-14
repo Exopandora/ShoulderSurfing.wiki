@@ -1,3 +1,23 @@
+# Callbacks #
+
+Callbacks can be used to implement custom behavior rules for Shoulder Surfing Reloaded.
+They can be registered in the `register` method of a Shoulder Surfing plugin (see [Plugins](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Plugins)).
+Optionally, a callback can implement the `ITickableCallback` interface to receive client ticks.
+
+```java
+public class CustomCallback implements IAdaptiveItemCallback, ITickableCallback {
+    @Override
+    public boolean isHoldingAdaptiveItem(Minecraft minecraft, LivingEntity entity) {
+        return false;
+    }
+    
+    @Override
+    public void tick() {
+        // process tick here
+    }
+}
+```
+
 # IAdaptiveItemCallback #
 
 ```
