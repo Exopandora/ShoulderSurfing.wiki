@@ -38,3 +38,7 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
     }
 }
 ```
+
+# External Examples #
+
+- [Shoulder Surfing: Iron's Spells Integration](https://github.com/EchoEllet/shoulder-surfing-iron-spells-integration)
