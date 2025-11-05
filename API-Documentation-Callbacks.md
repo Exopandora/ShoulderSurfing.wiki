@@ -75,6 +75,69 @@ The final result is the minimum value from all partial results.
 ### Returns ###
 * float - The alpha value to use for camera entity rendering, ranging from <code>0.0F</code> (invisible) to <code>1.0F</code> (opaque)
 
+# IPlayerStateCallback #
+
+This callback allows providing the raw input state that Shoulder Surfing uses to determine whether the player is attacking, interacting with an item, or picking (mouse middle click).
+It does not define what should happen — Shoulder Surfing decides that based on its own logic.
+For example, a controller mod can report that the attack input is pressed using isAttacking, without caring what Shoulder Surfing does in response.
+Consider using a different API if you want to control the exact behavior. The exact behavior when any of these is true is handled entirely by Shoulder Surfing.
+The final result is calculated from all partial results using a logical OR.
+If no callback provides a definitive result, the default logic is used.
+
+```java
+Result isAttacking(
+	IsAttackingContext context
+)
+```
+
+### Parameters ###
+* context - The arguments of this callback
+
+### Returns ###
+* Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
+
+---
+
+```java
+Result isInteracting(
+	IsInteractingContext context
+)
+```
+
+### Parameters ###
+* context - The arguments of this callback
+
+### Returns ###
+* Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
+
+---
+
+```java
+Result isPicking(
+	IsPickingContext context
+)
+```
+
+### Parameters ###
+* context - The arguments of this callback
+
+### Returns ###
+* Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
+
+---
+
+```java
+Result isUsingItem(
+	IsUsingContext context
+)
+```
+
+### Parameters ###
+* context - The arguments of this callback
+
+### Returns ###
+* Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
+
 # ITargetCameraOffsetCallback #
 
 This callback can be used to implement custom target camera offsets.
