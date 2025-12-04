@@ -2,7 +2,7 @@
 
 Callbacks can be used to implement custom behavior rules for Shoulder Surfing Reloaded.
 They can be registered in the `register` method of a Shoulder Surfing plugin (see [Plugins](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Plugins)).
-Optionally, a callback can implement the `ITickableCallback` interface to receive client ticks.
+Optionally, a callback can implement the `ITickableCallback` interface to receive client ticks (since 4.14.0).
 
 ```java
 public class CustomCallback implements IAdaptiveItemCallback, ITickableCallback {
@@ -37,6 +37,8 @@ The final result is calculated from all partial results using a logical OR.
 ### Returns ###
 * boolean - `true` if the dynamic crosshair should be displayed, `false` if the static crosshair should be displayed
 
+Since 2.3.0
+
 # ICameraCouplingCallback #
 
 ```java
@@ -53,6 +55,8 @@ The final result is calculated from all partial results using a logical OR.
 
 ### Returns ###
 * boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
+
+Since 4.11.0
 
 # ICameraEntityTransparencyCallback #
 
@@ -75,6 +79,8 @@ The final result is the minimum value from all partial results.
 ### Returns ###
 * float - The alpha value to use for camera entity rendering, ranging from <code>0.0F</code> (invisible) to <code>1.0F</code> (opaque)
 
+Since 4.14.0
+
 # IPlayerStateCallback #
 
 This callback allows providing the raw input state that Shoulder Surfing uses to determine whether the player is attacking, interacting with an item, or picking (mouse middle click).
@@ -96,6 +102,8 @@ Result isAttacking(
 ### Returns ###
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
 
+Since 4.15.0
+
 ---
 
 ```java
@@ -109,6 +117,8 @@ Result isInteracting(
 
 ### Returns ###
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
+
+Since 4.15.0
 
 ---
 
@@ -124,6 +134,8 @@ Result isPicking(
 ### Returns ###
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
 
+Since 4.15.0
+
 ---
 
 ```java
@@ -137,6 +149,8 @@ Result isUsingItem(
 
 ### Returns ###
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
+
+Since 4.15.0
 
 # ITargetCameraOffsetCallback #
 
@@ -160,6 +174,8 @@ Vec3 pre(
 ### Returns ###
 * Vec3 - The modified target offset for the camera
 
+Since 4.1.0
+
 ---
 
 ```java
@@ -177,3 +193,5 @@ Vec3 post(
 
 ### Returns ###
 * Vec3 - The modified target offset for the camera
+
+Since 4.1.0
