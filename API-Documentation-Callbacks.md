@@ -81,6 +81,39 @@ The final result is the minimum value from all partial results.
 
 Since 4.14.0
 
+# ICameraRotationSetupCallback #
+
+This callback can be used to change the camera angle computation.
+Both methods provide a default NOP implementation.
+
+```java
+void pre(
+    CameraRotationSetupContext context,
+    CameraRotationSetupResult result
+)
+```
+
+### Parameters ###
+* context - The arguments of this callback
+* result - The result of this callback
+
+Since 4.17.0
+
+---
+
+```java
+void post(
+    CameraRotationSetupContext context,
+    CameraRotationSetupResult result
+)
+```
+
+### Parameters ###
+* context - The arguments of this callback
+* result - The result of this callback
+
+Since 4.17.0
+
 # IPlayerStateCallback #
 
 This callback allows providing the raw input state that Shoulder Surfing uses to determine whether the player is attacking, interacting with an item, or picking (mouse middle click).
