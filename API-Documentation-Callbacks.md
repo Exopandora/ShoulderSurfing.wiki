@@ -20,15 +20,15 @@ public class CustomCallback implements IAdaptiveItemCallback, ITickableCallback 
 
 # IAdaptiveItemCallback #
 
+This callback can be used to implement custom switching behaviour for the adaptive crosshair for any item held.
+The final result is calculated from all partial results using a logical OR.
+
 ```java
 boolean isHoldingAdaptiveItem(
     Minecraft minecraft,
     LivingEntity entity
 )
 ```
-
-This callback can be used to implement custom switching behaviour for the adaptive crosshair for any item held.
-The final result is calculated from all partial results using a logical OR.
 
 ### Parameters ###
 * minecraft - The Minecraft instance
@@ -41,14 +41,14 @@ Since 2.3.0
 
 # ICameraCouplingCallback #
 
+This callback can be used to implement custom camera coupling rules.
+The final result is calculated from all partial results using a logical OR.
+
 ```java
 boolean isForcingCameraCoupling(
     Minecraft minecraft
 )
 ```
-
-This callback can be used to implement custom camera coupling rules.
-The final result is calculated from all partial results using a logical OR.
 
 ### Parameters ###
 * minecraft - The Minecraft instance
