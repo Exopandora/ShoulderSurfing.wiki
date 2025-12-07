@@ -152,6 +152,22 @@ Result isUsingItem(
 
 Since 4.15.0
 
+---
+
+```java
+Result isRidingBoat(
+	IsRidingBoatContext context
+)
+```
+
+### Parameters ###
+* context - The arguments of this callback
+
+### Returns ###
+* Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
+
+Since 4.17.0
+
 # ITargetCameraOffsetCallback #
 
 This callback can be used to implement custom target camera offsets.
