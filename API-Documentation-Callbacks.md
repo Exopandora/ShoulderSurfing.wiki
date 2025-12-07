@@ -114,6 +114,26 @@ void post(
 
 Since 4.17.0
 
+# IPlayerInputCallback #
+
+This callback can be used to force vanilla movement inputs.
+This can be useful when movement is computed server side via xxa, yya and zza fields.
+The final result is calculated from all partial results using a logical OR.
+
+```java
+boolean isForcingVanillaMovementInput(
+    IsForcingVanillaMovementInputContext context
+)
+```
+
+### Parameters ###
+* context - The context of this callback
+
+### Returns ###
+* boolean - `true` when modifications should be disabled
+
+Since 4.17.0
+
 # IPlayerStateCallback #
 
 This callback allows providing the raw input state that Shoulder Surfing uses to determine whether the player is attacking, interacting with an item, or picking (mouse middle click).
