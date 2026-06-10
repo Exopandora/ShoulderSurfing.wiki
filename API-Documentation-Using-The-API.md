@@ -5,4 +5,5 @@ The API can be accessed in the following way:
 ShoulderSurfing.getInstance()
 ```
 
-**NOTE**: A mod loader specific implementation must be present at runtime.
+> [!NOTE]
+> A mod loader specific implementation must be present at runtime.

@@ -1,5 +1,4 @@
-# IAdaptiveItemCallback #
-
+# IAdaptiveItemCallback
 ```java
 public class ExamplePlugin implements IShoulderSurfingPlugin {
     @Override
@@ -39,6 +38,5 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
 }
 ```
 
-# External Examples #
-
+# External Examples
 - [Shoulder Surfing: Iron's Spells Integration](https://github.com/EchoEllet/shoulder-surfing-iron-spells-integration)

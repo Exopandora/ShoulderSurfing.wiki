@@ -1,12 +1,12 @@
-# Gradle Setup #
+# Gradle Setup
 
 To get stared with developing with Shoulder Surfing Reloaded you need to add it as a dependency to your `build.gradle[.kts]`.
 The following sections will explain you how to that using either Modrinth Maven or Curse Maven.
 All examples use the Gradle Kotlin DSL.
 
-## Repository Configuration ##
+## Repository Configuration
 
-#### Using Modrinth Maven ####
+#### Using Modrinth Maven
 
 ```kotlin
 repositories {
@@ -22,7 +22,7 @@ repositories {
 }
 ```
 
-#### Using Curse Maven ####
+#### Using Curse Maven
 
 ```kotlin
 repositories {
@@ -34,11 +34,11 @@ repositories {
 }
 ```
 
-### Dependency Configuration ###
+### Dependency Configuration
 
 The latest API version of Shoulder Surfing Reloaded can be found [here](https://www.curseforge.com/minecraft/mc-mods/shoulder-surfing-reloaded/files/all).
 
-#### Using Modrinth Maven ####
+#### Using Modrinth Maven
 
 You can view the documentation for Modrinth Maven [here](https://support.modrinth.com/en/articles/8801191-modrinth-maven).
 
@@ -51,7 +51,7 @@ dependencies {
 }
 ```
 
-#### Using Curse Maven ####
+#### Using Curse Maven
 
 Please note that Curse Maven requires the file ID and _not_ the version of Shoulder Surfing Reloaded.
 You can view the documentation for Curse Maven [here](https://www.cursemaven.com/).

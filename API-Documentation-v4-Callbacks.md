@@ -1,7 +1,6 @@
-# Callbacks #
-
+# Callbacks
 Callbacks can be used to implement custom behavior rules for Shoulder Surfing Reloaded.
-They can be registered in the `register` method of a Shoulder Surfing plugin (see [Plugins](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Plugins)).
+They can be registered in the `register` method of a Shoulder Surfing plugin (see [Plugins](/API-Documentation-Plugins)).
 Optionally, a callback can implement the `ITickableCallback` interface to receive client ticks (since 4.14.0).
 
 ```java
@@ -18,8 +17,7 @@ public class CustomCallback implements IAdaptiveItemCallback, ITickableCallback 
 }
 ```
 
-# IAdaptiveItemCallback #
-
+# IAdaptiveItemCallback
 This callback can be used to implement custom switching behaviour for the adaptive crosshair for any item held.
 The final result is calculated from all partial results using a logical OR.
 
@@ -30,17 +28,16 @@ boolean isHoldingAdaptiveItem(
 )
 ```
 
-### Parameters ###
+### Parameters
 * minecraft - The Minecraft instance
 * entity - The current camera entity
 
-### Returns ###
+### Returns
 * boolean - `true` if the dynamic crosshair should be displayed, `false` if the static crosshair should be displayed
 
 Since 2.3.0
 
-# ICameraCouplingCallback #
-
+# ICameraCouplingCallback
 This callback can be used to implement custom camera coupling rules.
 The final result is calculated from all partial results using a logical OR.
 
@@ -50,16 +47,15 @@ boolean isForcingCameraCoupling(
 )
 ```
 
-### Parameters ###
+### Parameters
 * minecraft - The Minecraft instance
 
-### Returns ###
+### Returns
 * boolean - `true` if the camera should be coupled, `false` if the camera can be decoupled
 
 Since 4.11.0
 
-# ICameraEntityTransparencyCallback #
-
+# ICameraEntityTransparencyCallback
 ```java
 float getCameraEntityAlpha(
     IShoulderSurfing instance,
@@ -71,18 +67,17 @@ float getCameraEntityAlpha(
 This callback can be used to implement custom camera entity transparency rules.
 The final result is the minimum value from all partial results.
 
-### Parameters ###
+### Parameters
 * instance - The IShoulderSurfing instance
 * cameraEntity - The camera entity
 * partialTick - The render partial tick
 
-### Returns ###
+### Returns
 * float - The alpha value to use for camera entity rendering, ranging from <code>0.0F</code> (invisible) to <code>1.0F</code> (opaque)
 
 Since 4.14.0
 
-# ICameraRotationSetupCallback #
-
+# ICameraRotationSetupCallback
 This callback can be used to change the camera angle computation.
 Both methods provide a default NOP implementation.
 
@@ -93,7 +88,7 @@ void pre(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The arguments of this callback
 * result - The result of this callback
 
@@ -108,14 +103,13 @@ void post(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The arguments of this callback
 * result - The result of this callback
 
 Since 4.17.0
 
-# IPlayerInputCallback #
-
+# IPlayerInputCallback
 This callback can be used to force vanilla movement inputs.
 This can be useful when movement is computed server side via xxa, yya and zza fields.
 The final result is calculated from all partial results using a logical OR.
@@ -126,16 +120,15 @@ boolean isForcingVanillaMovementInput(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The context of this callback
 
-### Returns ###
+### Returns
 * boolean - `true` when modifications should be disabled
 
 Since 4.17.0
 
-# IPlayerStateCallback #
-
+# IPlayerStateCallback
 This callback allows providing the raw input state that Shoulder Surfing uses to determine whether the player is attacking, interacting with an item, or picking (mouse middle click).
 It does not define what should happen — Shoulder Surfing decides that based on its own logic.
 For example, a controller mod can report that the attack input is pressed using isAttacking, without caring what Shoulder Surfing does in response.
@@ -149,10 +142,10 @@ Result isAttacking(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The arguments of this callback
 
-### Returns ###
+### Returns
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
 
 Since 4.15.0
@@ -165,10 +158,10 @@ Result isInteracting(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The arguments of this callback
 
-### Returns ###
+### Returns
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
 
 Since 4.15.0
@@ -181,10 +174,10 @@ Result isPicking(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The arguments of this callback
 
-### Returns ###
+### Returns
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
 
 Since 4.15.0
@@ -197,10 +190,10 @@ Result isUsingItem(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The arguments of this callback
 
-### Returns ###
+### Returns
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
 
 Since 4.15.0
@@ -213,16 +206,15 @@ Result isRidingBoat(
 )
 ```
 
-### Parameters ###
+### Parameters
 * context - The arguments of this callback
 
-### Returns ###
+### Returns
 * Result - The result state. Either `TRUE`, `FALSE` or `PASS`.
 
 Since 4.17.0
 
-# ITargetCameraOffsetCallback #
-
+# ITargetCameraOffsetCallback
 This callback can be used to implement custom target camera offsets.
 There are two distinct methods, invoked at different time steps of the camera offset calculation.
 Both methods provide a default NOP implementation.
@@ -235,12 +227,12 @@ Vec3 pre(
 )
 ```
 
-### Parameters ###
+### Parameters
 * instance - The IShoulderSurfing instance
 * targetOffset - The target offset for the camera
 * defaultOffset - The default offset for the camera, without any prior modifications
 
-### Returns ###
+### Returns
 * Vec3 - The modified target offset for the camera
 
 Since 4.1.0
@@ -255,12 +247,12 @@ Vec3 post(
 )
 ```
 
-### Parameters ###
+### Parameters
 * instance - The IShoulderSurfing instance
 * targetOffset - The target offset for the camera, after offset multipliers have been applied
 * defaultOffset - The default offset for the camera, without any prior modifications
 
-### Returns ###
+### Returns
 * Vec3 - The modified target offset for the camera
 
 Since 4.1.0

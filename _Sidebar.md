@@ -1,18 +1,22 @@
 **Wiki**
 
-* [Welcome](https://github.com/Exopandora/ShoulderSurfing/wiki)
+* [Welcome](Home)
 
 **API Documentation**
 
-* [Getting Started](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Getting-Started)
-* [Using the API](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Using-The-API)
-* [Plugins](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Plugins)
-  * [Callbacks](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks)
-    * [IAdaptiveItemCallback](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks#IAdaptiveItemCallback)
-    * [ICameraCouplingCallback](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks#ICameraCouplingCallback)
-    * [ICameraEntityTransparencyCallback](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks#ICameraEntityTransparencyCallback)
-    * [ICameraRotationSetupCallback](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks#ICameraRotationSetupCallback)
-    * [IPlayerInputCallback](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks#IPlayerInputCallback)
-    * [IPlayerStateCallback](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks#IPlayerStateCallback)
-    * [ITargetCameraOffsetCallback](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Callbacks#ITargetCameraOffsetCallback)
-  * [Examples](https://github.com/Exopandora/ShoulderSurfing/wiki/API-Documentation-Examples)
+* [Getting Started](API-Documentation-Getting-Started)
+* [Using the API](API-Documentation-Using-The-API)
+* Version 5
+  * [Plugins](API-Documentation-v5-Plugins)
+    * [Events](API-Documentation-v5-Events)
+* Version 4
+  * [Plugins](API-Documentation-v4-Plugins)
+    * [Callbacks](API-Documentation-v4-Callbacks)
+      * [IAdaptiveItemCallback](API-Documentation-v4-Callbacks#IAdaptiveItemCallback)
+      * [ICameraCouplingCallback](API-Documentation-v4-Callbacks#ICameraCouplingCallback)
+      * [ICameraEntityTransparencyCallback](API-Documentation-v4-Callbacks#ICameraEntityTransparencyCallback)
+      * [ICameraRotationSetupCallback](API-Documentation-v4-Callbacks#ICameraRotationSetupCallback)
+      * [IPlayerInputCallback](API-Documentation-v4-Callbacks#IPlayerInputCallback)
+      * [IPlayerStateCallback](API-Documentation-v4-Callbacks#IPlayerStateCallback)
+      * [ITargetCameraOffsetCallback](API-Documentation-v4-Callbacks#ITargetCameraOffsetCallback)
+    * [Examples](API-Documentation-v4-Examples)
