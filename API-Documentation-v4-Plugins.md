@@ -12,7 +12,6 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
         // register your callbacks here
     }
 }
-
 ```
 
 ## Registering a plugin
