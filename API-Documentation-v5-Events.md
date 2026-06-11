@@ -24,6 +24,10 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
 The default priority for event handlers is 1000.
 Event handlers are sorted by natural order, meaning that event handlers with a lower priority will be called first.
 If two event handlers are registered with the same priority, the event handler who was registered first will be called first.
+
+Some events are cancellable, allowing consumers to call `event.cancel()`.
+This stops the event from being processed by any subsequent event handlers.
+
 A list of available event types can be found [here](https://github.com/Exopandora/ShoulderSurfing/tree/master/api/src/main/java/com/github/exopandora/shouldersurfing/event).
 
 ## Examples
