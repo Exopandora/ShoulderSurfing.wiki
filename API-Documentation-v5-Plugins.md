@@ -27,5 +27,5 @@ The JSON must contain a single array field called "entrypoints", which points to
 }
 ```
 
-When the game loads, Shoulder Surfing Reloaded will read that file and create plugin instances for each entry.
-This happens at the end of the `Minecraft` class constructor invocation.
+When the game loads, Shoulder Surfing Reloaded will read that file and create instances for each entry.
+Entrypoints will be loaded at the end of the `Minecraft` class constructor invocation in the order listed.
