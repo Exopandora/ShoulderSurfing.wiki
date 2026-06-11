@@ -1,8 +1,8 @@
 # Events
 Events handlers can be used to extend the functionality of Shoulder Surfing Reloaded or implement compatibility features.
-They can be registered to the event bus in the `register` method of a Shoulder Surfing plugin (see [Plugins](/API-Documentation-Plugins)).
+They need be registered to the event bus in the `register` method of a Shoulder Surfing plugin (see [Plugins](/API-Documentation-v5-Plugins)).
 
-The following example registers a new ComputePlayerAimStateEventHandler that sets the aiming state to `true` when the camera entity is holding a stick:
+The following example registers a new ComputePlayerAimStateEventHandler with priority 1000, which sets the aiming state to `true` when the camera entity is holding a stick:
 
 ```java
 import com.github.exopandora.shouldersurfing.api.client.event.ComputePlayerAimStateEvent;
@@ -12,7 +12,7 @@ import com.github.exopandora.shouldersurfing.api.plugin.IShoulderSurfingPlugin;
 public class ExamplePlugin implements IShoulderSurfingPlugin {
     @Override
     public void register(IEventBus eventBus) {
-        eventBus.register((ComputePlayerAimStateEvent event) -> {
+        eventBus.register(1000, (ComputePlayerAimStateEvent event) -> {
             if (!event.getResult()) {
                 event.setResult(event.getEntity().getMainHandItem().is(Items.STICK));
             }
@@ -21,6 +21,9 @@ public class ExamplePlugin implements IShoulderSurfingPlugin {
 }
 ```
 
+The default priority for event handlers is 1000.
+Event handlers are sorted by natural order, meaning that event handlers with a lower priority will be called first.
+If two event handlers are registered with the same priority, the event handler who was registered first will be called first.
 A list of available event types can be found [here](https://github.com/Exopandora/ShoulderSurfing/tree/master/api/src/main/java/com/github/exopandora/shouldersurfing/event).
 
 ## Examples
