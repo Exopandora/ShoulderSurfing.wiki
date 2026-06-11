@@ -7,6 +7,7 @@ Below you can find a list of relevant links on how to use the Shoulder Surfing A
 * [Getting Started](API-Documentation-Getting-Started)
 * [Using the API](API-Documentation-Using-The-API)
 * Version 5
+  * [Migration from version 4](API-Documentation-v5-Migration)
   * [Plugins](API-Documentation-v5-Plugins)
     * [Events](API-Documentation-v5-Events)
 * Version 4
