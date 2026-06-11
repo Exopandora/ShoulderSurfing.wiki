@@ -41,7 +41,9 @@ This allows the specification of multiple entrypoints for a single mod file.
 }
 ```
 
-## Migrating callbacks to events
+## API Changes
+
+### Migrating callbacks to events
 Shoulder Surfing Reloaded 5 replaces the callback system with a new event system.
 Events need be registered to the event bus in the `register` method of a Shoulder Surfing plugin (see [Plugins](/API-Documentation-v5-Plugins)).
 Instead of an `IShoulderSurfingRegistrar` instance, the `register` method now receives a single `IEventBus` instance:
@@ -74,3 +76,23 @@ The following table provides a mapping of legacy callback methods to events:
 | ITargetCameraOffsetCallback       | pre                           | ComputeTargetCameraOffsetEvent       |
 | ITargetCameraOffsetCallback       | post                          | ComputeTargetCameraOffsetEvent       |
 | ITickableCallback                 | tick                          | TickEvent                            |
+
+### Config changes
+The `IClientConfig` interface was split into multiple interfaces, providing getter methods for their instances instead.
+Additionally, the following config getters were renamed:
+
+| Previous name                      | New name                              |
+|------------------------------------|---------------------------------------|
+| doCenterPlayerSounds               | isPlayerSoundCentered                 |
+| isUnlimitedOffsetX                 | isOffsetXUnlimited                    |
+| isUnlimitedOffsetY                 | isOffsetYUnlimited                    |
+| isUnlimitedOffsetZ                 | isOffsetZUnlimited                    |
+| doDynamicallyAdjustOffsets         | isOffsetDynamic                       |
+| showObstructionIndicatorWhenAiming | isObstructionIndicatorShownWhenAiming |
+| useCustomRaytraceDistance          | isCustomRaytraceDistanceEnabled       |
+| replaceDefaultPerspective          | isThirdPersonReplaced                 |
+| doRememberLastPerspective          | isPerspectivePersistent               |
+| turnPlayerTransparentWhenAiming    | isPlayerTransparentWhenAiming         |
+| shouldPlayerXRotFollowCamera       | isPlayerXRotFollowingCamera           |
+| shouldPlayerYRotFollowCamera       | isPlayerYRotFollowingCamera           |
+| shouldPlayerZRotFollowCamera       | isPlayerZRotFollowingCamera           |
