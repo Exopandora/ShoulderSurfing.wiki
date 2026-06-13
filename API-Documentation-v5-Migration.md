@@ -6,13 +6,13 @@ The following sections show you how to migrate an existing plugin for Shoulder S
 ## Package changes
 The following api classes were moved to a different package:
 
-| Previous package name                                                       | New package name                                                                   |
+| Previous qualified name                                                     | New qualified name                                                                 |
 |-----------------------------------------------------------------------------|------------------------------------------------------------------------------------|
 | com.github.exopandora.shouldersurfing.api.client.ICameraEntityRenderer      | com.github.exopandora.shouldersurfing.api.client.renderer.ICameraEntityRenderer    |
 | com.github.exopandora.shouldersurfing.api.client.IClientConfig              | com.github.exopandora.shouldersurfing.api.client.config.IClientConfig              |
 | com.github.exopandora.shouldersurfing.api.client.ICrosshairRenderer         | com.github.exopandora.shouldersurfing.api.client.renderer.ICrosshairRenderer       |
 | com.github.exopandora.shouldersurfing.api.client.IObjectPicker              | com.github.exopandora.shouldersurfing.api.client.world.phys.IObjectPicker          |
-| com.github.exopandora.shouldersurfing.api.client.ShoulderSurfing            | com.github.exopandora.shouldersurfing.api.ShoulderSurfing                          |
+| com.github.exopandora.shouldersurfing.api.client.ShoulderSurfing            | com.github.exopandora.shouldersurfing.api.client.IShoulderSurfing                  |
 | com.github.exopandora.shouldersurfing.api.model.CameraDistanceAttributeMode | com.github.exopandora.shouldersurfing.api.client.CameraDistanceAttributeMode       |
 | com.github.exopandora.shouldersurfing.api.model.Couple                      | com.github.exopandora.shouldersurfing.api.util.Couple                              |
 | com.github.exopandora.shouldersurfing.api.model.CrosshairType               | com.github.exopandora.shouldersurfing.api.client.CrosshairType                     |
@@ -84,15 +84,25 @@ Additionally, the following config getters were renamed:
 | Previous name                      | New name                              |
 |------------------------------------|---------------------------------------|
 | doCenterPlayerSounds               | isPlayerSoundCentered                 |
+| doDynamicallyAdjustOffsets         | isOffsetDynamic                       |
+| doOrientCameraOnTeleport           | isCameraOrientedOnTeleport            |
+| doRememberLastPerspective          | isPerspectivePersistent               |
+| doRenderCrosshair                  | isCrosshairVisible                    |
+| doRenderObstructionCrosshair       | isObstructionCrosshairVisible         |
+| doRenderObstructionIndicator       | isCrosshairDynamic                    |
+| getFollowPlayerRotations           | isCameraTurningWithPlayer             |
+| getFollowPlayerRotationsDelay      | getCameraTurningWithPlayerDelay       |
+| getPlayerYRotFollowAngleLimit      | getPlayerYRotTurnAngleLimit           |
+| isPlayerXRotFollowingCamera        | isPlayerXRotTurningWithCamera         |
+| isPlayerYRotFollowingCamera        | isPlayerYRotTurningWithCamera         |
 | isUnlimitedOffsetX                 | isOffsetXUnlimited                    |
 | isUnlimitedOffsetY                 | isOffsetYUnlimited                    |
 | isUnlimitedOffsetZ                 | isOffsetZUnlimited                    |
-| doDynamicallyAdjustOffsets         | isOffsetDynamic                       |
-| showObstructionIndicatorWhenAiming | isObstructionIndicatorShownWhenAiming |
-| useCustomRaytraceDistance          | isCustomRaytraceDistanceEnabled       |
 | replaceDefaultPerspective          | isThirdPersonReplaced                 |
-| doRememberLastPerspective          | isPerspectivePersistent               |
-| turnPlayerTransparentWhenAiming    | isPlayerTransparentWhenAiming         |
 | shouldPlayerXRotFollowCamera       | isPlayerXRotFollowingCamera           |
 | shouldPlayerYRotFollowCamera       | isPlayerYRotFollowingCamera           |
 | shouldPlayerZRotFollowCamera       | isPlayerZRotFollowingCamera           |
+| showObstructionIndicator           | isObstructionIndicatorEnabled         |
+| showObstructionIndicatorWhenAiming | isObstructionIndicatorShownWhenAiming |
+| turnPlayerTransparentWhenAiming    | isPlayerTransparentWhenAiming         |
+| useCustomRaytraceDistance          | isCustomRaytraceDistanceEnabled       |
