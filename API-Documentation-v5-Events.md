@@ -28,7 +28,7 @@ If two event handlers are registered with the same priority, the event handler w
 Some events are cancellable, allowing consumers to call `event.cancel()`.
 This stops the event from being processed by any subsequent event handlers.
 
-A list of available event types can be found [here](https://github.com/Exopandora/ShoulderSurfing/tree/master/api/src/main/java/com/github/exopandora/shouldersurfing/event).
+A list of available event types can be found [here](https://github.com/Exopandora/ShoulderSurfing/tree/master/api/src/main/java/com/github/exopandora/shouldersurfing/api/client/event).
 
 ## Examples
 Shoulder Surfing Reloaded internally uses the plugin system to implement core functionality.
