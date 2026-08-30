@@ -1,6 +1,6 @@
 # Events
 Events handlers can be used to extend the functionality of Shoulder Surfing Reloaded or implement compatibility features.
-They need be registered to the event bus in the `register` method of a Shoulder Surfing plugin (see [Plugins](/API-Documentation-v5-Plugins)).
+They need be registered to the event bus in the `register` method of a Shoulder Surfing plugin (see [Plugins](/Exopandora/ShoulderSurfing/wiki/API-Documentation-v5-Plugins)).
 
 The following example registers a new ComputePlayerAimStateEventHandler with priority 1000, which sets the aiming state to `true` when the camera entity is holding a stick:
 
