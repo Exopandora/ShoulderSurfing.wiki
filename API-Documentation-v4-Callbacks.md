@@ -1,6 +1,6 @@
 # Callbacks
 Callbacks can be used to implement custom behavior rules for Shoulder Surfing Reloaded.
-They can be registered in the `register` method of a Shoulder Surfing plugin (see [Plugins](/API-Documentation-Plugins)).
+They can be registered in the `register` method of a Shoulder Surfing plugin (see [Plugins](/Exopandora/ShoulderSurfing/wiki/API-Documentation-Plugins)).
 Optionally, a callback can implement the `ITickableCallback` interface to receive client ticks (since 4.14.0).
 
 ```java
